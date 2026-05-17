@@ -1,0 +1,18 @@
+   0.052194600s  INFO prepare_target{force=false package_id=rust-compass-app v0.1.0 (C:\Users\good5\rust-compass-app) target="rust-compass-app"}: cargo::core::compiler::fingerprint: fingerprint dirty for rust-compass-app v0.1.0 (C:\Users\good5\rust-compass-app)/Check { test: false }/TargetInner { name: "rust-compass-app", doc: true, ..: with_path("C:\\Users\\good5\\rust-compass-app\\src\\main.rs", Edition2024) }
+   0.052240500s  INFO prepare_target{force=false package_id=rust-compass-app v0.1.0 (C:\Users\good5\rust-compass-app) target="rust-compass-app"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.053162400s  INFO prepare_target{force=false package_id=macroquad v0.4.14 target="macroquad"}: cargo::core::compiler::fingerprint: fingerprint dirty for macroquad v0.4.14/Check { test: false }/TargetInner { ..: lib_target("macroquad", ["lib"], "C:\\Users\\good5\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\macroquad-0.4.14\\src\\lib.rs", Edition2021) }
+   0.053186600s  INFO prepare_target{force=false package_id=macroquad v0.4.14 target="macroquad"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.054858500s  INFO prepare_target{force=false package_id=glam v0.27.0 target="glam"}: cargo::core::compiler::fingerprint: fingerprint dirty for glam v0.27.0/Check { test: false }/TargetInner { name_inferred: true, benched: false, ..: lib_target("glam", ["lib"], "C:\\Users\\good5\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\glam-0.27.0\\src\\lib.rs", Edition2021) }
+   0.054876000s  INFO prepare_target{force=false package_id=glam v0.27.0 target="glam"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.055561300s  INFO prepare_target{force=false package_id=image v0.24.9 target="image"}: cargo::core::compiler::fingerprint: fingerprint dirty for image v0.24.9/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("image", ["lib"], "C:\\Users\\good5\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\image-0.24.9\\src\\lib.rs", Edition2021) }
+   0.055577900s  INFO prepare_target{force=false package_id=image v0.24.9 target="image"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.060906100s  INFO prepare_target{force=false package_id=miniquad v0.4.8 target="miniquad"}: cargo::core::compiler::fingerprint: fingerprint dirty for miniquad v0.4.8/Check { test: false }/TargetInner { ..: lib_target("miniquad", ["lib"], "C:\\Users\\good5\\.cargo\\registry\\src\\index.crates.io-1949cf8c6b5b557f\\miniquad-0.4.8\\src\\lib.rs", Edition2018) }
+   0.060925800s  INFO prepare_target{force=false package_id=miniquad v0.4.8 target="miniquad"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+   0.064032700s  INFO prepare_target{force=false package_id=rust-compass-app v0.1.0 (C:\Users\good5\rust-compass-app) target="rust-compass-app"}: cargo::core::compiler::fingerprint: fingerprint dirty for rust-compass-app v0.1.0 (C:\Users\good5\rust-compass-app)/Check { test: true }/TargetInner { name: "rust-compass-app", doc: true, ..: with_path("C:\\Users\\good5\\rust-compass-app\\src\\main.rs", Edition2024) }
+   0.064050800s  INFO prepare_target{force=false package_id=rust-compass-app v0.1.0 (C:\Users\good5\rust-compass-app) target="rust-compass-app"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(Stale)
+    Checking glam v0.27.0
+    Checking miniquad v0.4.8
+    Checking image v0.24.9
+    Checking macroquad v0.4.14
+    Checking rust-compass-app v0.1.0 (C:\Users\good5\rust-compass-app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.87s
